@@ -9,7 +9,7 @@
 
 I build AI agents and backend services in Python. My favorite part comes after the demo works, when I get to test what happens if a message arrives twice, a pod crashes or a model falls behind.
 
-Based in **Islamabad, Pakistan** · Available for full-time roles from **January 4, 2027**.
+Based in **Islamabad, Pakistan**.
 
 ## Selected work
 
