@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="252" viewBox="0 0 1200 252" role="img" aria-labelledby="title">
+<title id="title">Hassnain Abbas — AI and Backend Engineer</title>
+<defs>
+  <linearGradient id="base"><stop stop-color="#090c14"/><stop offset="1" stop-color="#101c36"/></linearGradient>
+  <radialGradient id="light"><stop stop-color="#1d58e6" stop-opacity=".52"/><stop offset="1" stop-color="#214ed4" stop-opacity="0"/></radialGradient>
+  <linearGradient id="edge"><stop stop-color="#1e3779"/><stop offset=".47" stop-color="#214cb3"/><stop offset=".51" stop-color="#649aff"/><stop offset=".53" stop-color="#21479e"/><stop offset="1" stop-color="#112249"/></linearGradient>
+  <linearGradient id="glass" x2=".7" y2="1"><stop stop-color="#4d85fd"/><stop offset=".5" stop-color="#214ed4"/><stop offset="1" stop-color="#122558"/></linearGradient>
+  <pattern id="grid" width="52" height="26" patternUnits="userSpaceOnUse">
+    <path d="M0 0 52 26M0 26 52 0" stroke="#44619b" opacity=".35" stroke-width=".8"/>
+    <circle cx="26" cy="13" r="1.35" fill="#7199ed" opacity=".65"/>
+  </pattern>
+  <linearGradient id="fade"><stop offset=".46" stop-color="black"/><stop offset=".78" stop-color="white"/><stop offset="1" stop-color="white"/></linearGradient>
+  <mask id="reveal"><rect width="1200" height="252" fill="url(#fade)"/></mask>
+  <clipPath id="frame"><rect width="1200" height="252" rx="20"/></clipPath>
+  <path id="face" d="M-126 -4 -9 -60Q0 -64 9 -60L126 -4Q135 0 126 5L9 61Q0 65 -9 61L-126 5Q-135 0 -126 -4Z"/>
+  <g id="plate" stroke-linejoin="round">
+    <path d="M-130 0v13q0 4 6 7L-9 75q9 4 18 0l115-55q6-3 6-7V0Z" fill="url(#edge)" stroke="#527bdc"/>
+    <path d="M-130 9-9 67q9 4 18 0l121-58" stroke="#288aff" stroke-width="5" fill="none"/>
+    <path d="M-130 9-9 67q9 4 18 0l121-58" stroke="#a8e1ff" stroke-width="1.6" fill="none"/>
+    <use href="#face" fill="#102657" stroke="#97c8ff" stroke-width="1.8"/>
+    <use href="#face" transform="scale(.93)" fill="none" stroke="#527ad0"/>
+    <path d="M-103 -3h38l21 10h20L12 24h54M-53 -24h34L1 -14h63M-40 29h23L9 42h25" stroke="#679ff8" fill="none"/>
+    <g fill="#d0e8ff"><circle cx="-103" cy="-3" r="2"/><circle cx="66" cy="24" r="2"/><circle cx="34" cy="42" r="2"/><circle cx="-40" cy="29" r="2"/></g>
+  </g>
+  <g id="traces" fill="none" stroke="#5785e8" stroke-width="1.4">
+    <path d="M-106 -22 -153 -45h-50l-61 -30m158 76-42 -21h-96l-43 -21m175 57-49 24h-42l-89 43m184-47-61 30h-41l-51 25"/>
+    <g fill="#91c4ff"><circle cx="-264" cy="-75" r="3"/><circle cx="-244" cy="-20" r="3"/><circle cx="-203" cy="40" r="3"/><circle cx="-261" cy="91" r="3"/></g>
+  </g>
+</defs>
+<g clip-path="url(#frame)">
+  <rect width="1200" height="252" fill="url(#base)"/>
+  <rect width="1200" height="252" fill="url(#grid)" mask="url(#reveal)"/>
+  <ellipse cx="929" cy="128" rx="260" ry="207" fill="url(#light)"/>
+  <g transform="translate(930 143)">
+    <use href="#traces"/><use href="#traces" transform="scale(-1 1)"/>
+    <use href="#plate" y="18"/><use href="#plate" y="-10"/><use href="#plate" y="-38"/><use href="#plate" y="-67" transform="translate(0 2)"/>
+    <use href="#face" y="-65" fill="url(#glass)" stroke="#9bc8ff" stroke-width="1.8"/>
+    <use href="#face" transform="translate(0 -65) scale(.92)" fill="none" stroke="#91baff" opacity=".6"/>
+    <g transform="matrix(1 .48 -1 .48 0 -65)">
+      <rect x="-29" y="-29" width="58" height="58" rx="14" fill="#123390" stroke="#98c7ff"/>
+      <path d="M-15 15l9-30h8L-2 -4h10l3-11h8l-9 30H2L6 3H-4l-3 12Z" fill="white"/>
+    </g>
+  </g>
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="56" y="122" font-size="76" font-weight="700" letter-spacing="-3.6" fill="#f6f8ff">Hassnain Abbas<tspan fill="#82a7ff">.</tspan></text>
+    <text x="60" y="181" font-size="39" font-weight="500" letter-spacing="-1" fill="#91b4ff">AI &amp; Backend Engineer</text>
+  </g>
+</g>
+</svg>
